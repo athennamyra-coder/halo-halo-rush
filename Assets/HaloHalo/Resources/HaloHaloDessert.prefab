@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3303032151464061509
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 791392643933320676}
+  - component: {fileID: 3719962279022724687}
+  m_Layer: 0
+  m_Name: HaloHaloDessert
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &791392643933320676
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3303032151464061509}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3719962279022724687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3303032151464061509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98c667c857ab194479afa737e6683988, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.HaloHaloDessert
+  size: 0.85
+  spinSpeed: 18
+  layerTime: 0.45
+  layerPause: 0.18
+  glass: {fileID: 2100000, guid: 01f17126d7960444d97fbcd3e442588e, type: 2}
+  saucer: {fileID: 2100000, guid: 4cf9b1bc6951c9c4d87af46d32e8b0f2, type: 2}
+  spoon: {fileID: 2100000, guid: dac08df2847a1b54aac73e9fe68f0942, type: 2}
+  redJelly: {fileID: 2100000, guid: 906605fe53ff73a4a8a50799d76fed92, type: 2}
+  greenJelly: {fileID: 2100000, guid: d06a587390f13c94d9b876e52f3f88d2, type: 2}
+  nata: {fileID: 2100000, guid: 0679aee410bb3894ba5e4c1c6143e66f, type: 2}
+  banana: {fileID: 2100000, guid: 66e63c37ba84537428c576dd7fe73337, type: 2}
+  redBean: {fileID: 2100000, guid: c52b35273336a824d86cd9d11ef024ae, type: 2}
+  mango: {fileID: 2100000, guid: a490309ab2592614ca0566f619ea97f6, type: 2}
+  ube: {fileID: 2100000, guid: 8a2e971a3c83987479f7f66dc1c8836b, type: 2}
+  ice: {fileID: 2100000, guid: 49e50791cd9f9094b83d251a07874474, type: 2}
+  milk: {fileID: 2100000, guid: f78fc8adeef2f7d45a402d54d06d01d1, type: 2}
+  pinipig: {fileID: 2100000, guid: 32eaeb1cc7937d344865ff6f0518027e, type: 2}

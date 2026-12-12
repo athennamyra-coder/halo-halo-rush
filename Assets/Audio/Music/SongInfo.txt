@@ -1,0 +1,27 @@
+# SONG INFO – optional names and credits for Tools > Halo Halo Rush > Import Music
+#
+# Import Music reads each file in Playlist/ as "Artist - Title". Some downloads are named the other way
+# round ("Multo - Cup of Joe") or carry extra words, so a line here sets the right Title and Artist.
+#
+#   match words | Title | Artist | Source/License
+#
+# - "match words" only need to appear somewhere in the file name (capitals, spaces and symbols are ignored).
+# - The last column goes into MusicCredits.txt. Fill in the license/permission for each song (___).
+# - Lines with no matching file are ignored. Songs without a line here use the "Artist - Title" rule.
+# - After editing, run Tools > Halo Halo Rush > Import Music again.
+
+# Main theme (Assets/Audio/Music/Theme)
+halo halo song | Halo Halo Song | ___ | ___
+
+# Phone playlist (Assets/Audio/Music/Playlist)
+pag-ibig ng ikaw at ako | Pag-ibig ng Ikaw at Ako | Earl Agustin | https://www.youtube.com/watch?v=v4QFXeE_8-8 – License: ___
+estranghero | Estranghero | Cup of Joe | https://www.youtube.com/watch?v=vpCILVbYQA0 – License: ___
+pagtingin | Pagtingin | Ben&Ben | https://www.youtube.com/watch?v=xfQ_Fisto-8 – License: ___
+much better | Much Better (feat. Adda & Zo zo) | Skusta Clee | https://www.youtube.com/watch?v=lSoBgVKddWA – License: ___
+matikas | Matikas (feat. Uncle Dags, Icetizy & Smugglaz) | Gat Putch | https://www.youtube.com/watch?v=5jDtro8M4e0 – License: ___
+dito ang tingin | Dito Ang Tingin | Grizzy Bub | https://www.youtube.com/watch?v=GGqA5vTsLw0 – License: ___
+multo | Multo | Cup of Joe | https://www.youtube.com/watch?v=Rht8rS4cR1s – License: ___
+kanibalismo | Pag-ibig ay Kanibalismo II | fitterkarma | https://www.youtube.com/watch?v=gRJXp8zpQFo – License: ___
+ako ang bagyo | Ako ang Bagyo | Shean | https://www.youtube.com/watch?v=odH09ua1CeE – License: ___
+daniel caesar playlist | Daniel Caesar Playlist 2025 (mix) | Daniel Caesar | YouTube mix by @mxnmusicc (link: ___) – License: ___
+who knows | Who Knows | Daniel Caesar | https://www.youtube.com/watch?v=Y_BXtthvuaA – License: ___

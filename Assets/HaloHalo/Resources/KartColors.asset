@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0608f143b12446d469b5086045dc3aeb, type: 3}
+  m_Name: KartColors
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.KartColorData
+  colors:
+  - id: paint_classic
+    displayName: Classic Asul
+    color: {r: 0.4, g: 0.6, b: 0.84, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 0
+    unlocked: 1
+    specialUnlock: 0
+    original: 1
+    paintedAlbedo: {fileID: 0}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 
+  - id: paint_pula
+    displayName: Pula
+    color: {r: 0.86, g: 0.13, b: 0.13, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 15
+    unlocked: 0
+    specialUnlock: 0
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: 9a280c3157813c141b559c4464535634, type: 3}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 1:DB2121:0.00:0.50
+  - id: paint_dilaw
+    displayName: Dilaw
+    color: {r: 1, g: 0.83, b: 0.12, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 15
+    unlocked: 0
+    specialUnlock: 0
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: 5f98592b23c467c40a76637ef9e1f121, type: 3}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 1:FFD41F:0.00:0.50
+  - id: paint_berde
+    displayName: Berde
+    color: {r: 0.17, g: 0.66, b: 0.3, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 15
+    unlocked: 0
+    specialUnlock: 0
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: afdd3e518107bd341aab48f9b166df52, type: 3}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 1:2BA84C:0.00:0.50
+  - id: paint_lila
+    displayName: Lila
+    color: {r: 0.57, g: 0.36, b: 0.86, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 20
+    unlocked: 0
+    specialUnlock: 0
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: fb44b942a2eda1f46bc484a14e1b7395, type: 3}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 1:915CDB:0.00:0.50
+  - id: paint_rosas
+    displayName: Rosas
+    color: {r: 1, g: 0.48, b: 0.73, a: 1}
+    material: {fileID: 0}
+    metallic: 0
+    smoothness: 0.5
+    price: 20
+    unlocked: 0
+    specialUnlock: 0
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: 5824166d22344ae4d9c5b3f5d8a862c9, type: 3}
+    paintedMetallic: {fileID: 0}
+    bakedKey: 1:FF7ABA:0.00:0.50
+  - id: paint_ginto
+    displayName: Gintong Vespa
+    color: {r: 1, g: 0.79, b: 0.36, a: 1}
+    material: {fileID: 0}
+    metallic: 0.9
+    smoothness: 0.78
+    price: 80
+    unlocked: 0
+    specialUnlock: 1
+    original: 0
+    paintedAlbedo: {fileID: 2800000, guid: bddb2986060d4aa45ae350e2af5e66e2, type: 3}
+    paintedMetallic: {fileID: 2800000, guid: ef4297bd1d2224a4984d6e26bb3c7f99, type: 3}
+    bakedKey: 1:FFC95C:0.90:0.78

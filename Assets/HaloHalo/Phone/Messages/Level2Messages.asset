@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc29731305d86964f83ec198cacddcdb, type: 3}
+  m_Name: Level2Messages
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.LevelMessages
+  levelNumber: 2
+  clockStartMinutes: 615
+  messages:
+  - key: Msg_L2_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: "Ngayon, nata de coco sa baybayin! Huwag kalimutan ang mga piso, may
+      \u20B1{coins} ka na."
+    english: "Now, nata de coco at the beach! Don't forget the coins, you already
+      have \u20B1{coins}."
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L2_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Kolektahin mo ang 10 nata de coco. Ingat sa nahuhulog na niyog at sa
+      mga lambat. Pumunta ka sa lagusan, tapos bumalik ka.
+    english: Collect 10 nata de coco. Watch out for falling coconuts and nets. Drive
+      to the tunnel, then come back.
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L2_Hint
+    speaker: Tito Berto
+    avatar: {fileID: 21300000, guid: b45bb04d6a3258947ae36483a93853ad, type: 3}
+    tagalog: May shortcut sa tabing-dagat, pero mag-ingat sa mga bangka at lambat!
+    english: There's a shortcut along the shore, but watch out for the boats and
+      nets!
+    trigger: 4
+    triggerValue: 0
+  - key: Msg_L2_Complete
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Galing mo, {player}! Tatlo na lang!
+    english: Great job, {player}! Three more to go!
+    trigger: 5
+    triggerValue: 0

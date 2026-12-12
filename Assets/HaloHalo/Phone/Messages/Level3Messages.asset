@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc29731305d86964f83ec198cacddcdb, type: 3}
+  m_Name: Level3Messages
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.LevelMessages
+  levelNumber: 3
+  clockStartMinutes: 760
+  messages:
+  - key: Msg_L3_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Mangga naman sa palengke! Ingat sa mga traysikel at kariton.
+    english: Next, mangoes at the market! Watch out for the tricycles and pushcarts.
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L3_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Kolektahin mo ang 12 mangga bago maubos ang oras. Madulas ang basang
+      daan sa palengke ng isda!
+    english: Collect 12 mangoes before time runs out. The wet road by the fish market
+      is slippery!
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L3_Hint
+    speaker: Tito Berto
+    avatar: {fileID: 21300000, guid: b45bb04d6a3258947ae36483a93853ad, type: 3}
+    tagalog: May eskinita sa pagitan ng mga puwesto, mas mabilis doon!
+    english: There's an alley between the stalls, it's faster that way!
+    trigger: 4
+    triggerValue: 0
+  - key: Msg_L3_Coins
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Maraming piso sa palengke, nakakalat sa tabi ng mga puwesto. Ingat sa
+      mga traysikel!
+    english: There are lots of coins in the market, scattered beside the stalls.
+      Watch out for tricycles!
+    trigger: 4
+    triggerValue: 0
+  - key: Msg_L3_Complete
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Galing mo, {player}! Dalawa na lang!
+    english: Great job, {player}! Two more to go!
+    trigger: 5
+    triggerValue: 0

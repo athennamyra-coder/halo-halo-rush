@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a10ef658c9a0a04dae978ac104728fc, type: 3}
+  m_Name: HaloHaloAssets
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.GameAssets
+  titleFont: {fileID: 11400000, guid: 0e141b3397d234c8685509c5d77ebcf1, type: 2}
+  bodyFont: {fileID: 11400000, guid: 75063828274bdb145a55f6dd2f22e8b2, type: 2}
+  menuMusic: {fileID: 8300000, guid: 1939f7149c0fae14a891ac314cb2e8f3, type: 3}
+  raceMusic: {fileID: 8300000, guid: 1939f7149c0fae14a891ac314cb2e8f3, type: 3}
+  countdownClip: {fileID: 8300000, guid: a935550c6172c6548b1bc8de6e56618a, type: 3}
+  goClip: {fileID: 8300000, guid: 30a284806deffbb4691f78109d0b617b, type: 3}
+  pickupClip: {fileID: 0}
+  checkpointClip: {fileID: 0}
+  bonkClip: {fileID: 0}
+  ingredientModels:
+  - {fileID: 2760371813491249758, guid: 7664f70750024da4c91ba6a4177e944b, type: 3}
+  - {fileID: 685299210043164456, guid: 17b19454353c65e4096ddf2d584300bd, type: 3}
+  - {fileID: 576230947690038159, guid: 24a52439f07c94646ac8cd537b13f04d, type: 3}
+  - {fileID: 9174000737588089394, guid: 631789f2fb9839e4ba8dddf2c104070a, type: 3}
+  - {fileID: 1575581341194331546, guid: 75b9f378c8fa70244a5622a8ea5dd579, type: 3}
+  confettiPrefab: {fileID: 8248035574526422845, guid: 1ef7e0fc6ab621141bb68caf435ee253,
+    type: 3}
+  particleSoft: {fileID: 2100000, guid: 0900f723038f8aa44830533edf622486, type: 2}
+  particleSpark: {fileID: 2100000, guid: 6c26a9f04e1742744bddf329488f7a5a, type: 2}
+  particleLeaf: {fileID: 2100000, guid: aae0d79c02d860949b51587331b1f43a, type: 2}
+  dustMaterial: {fileID: 2100000, guid: ae2440e77386deb439f6f4a69abd9dce, type: 2}
+  panelMaterial: {fileID: 2100000, guid: 31409050b2017a14caf73e7482ce820c, type: 2}
+  panelEdgeMaterial: {fileID: 2100000, guid: 70b25e147e68a8a4fb6d616fcd8f8e7c, type: 2}
+  starGoldMaterial: {fileID: 2100000, guid: 03c0bef1f8e353c4c9dd11ea9c0d37a5, type: 2}
+  starEmptyMaterial: {fileID: 2100000, guid: 4ad0424ea232ff24889954772e659859, type: 2}
+  lockMaterial: {fileID: 2100000, guid: 825e34487ececb047b8d0f0ad6d83306, type: 2}
+  flagStringMaterial: {fileID: 2100000, guid: 0fd3363f3908f3f46aa048ece60a5bc9, type: 2}
+  flagMaterials:
+  - {fileID: 2100000, guid: 52104b32d8f3234428abccd59d8d383c, type: 2}
+  - {fileID: 2100000, guid: a203bcd28f0cbae4dbb7a8a86271b2cd, type: 2}
+  - {fileID: 2100000, guid: 7768bc14dfacc76409877d0e50bfedd7, type: 2}
+  - {fileID: 2100000, guid: 5367763f83d2fa144932ef4a167cc49b, type: 2}
+  - {fileID: 2100000, guid: 8b9e2f361ba494b40810803b69184a3f, type: 2}
+  - {fileID: 2100000, guid: 7df5eab118c5aa34bae1254566383a3d, type: 2}
+  minimapMaterial: {fileID: 2100000, guid: 5e96000003596644499453dff64bb52d, type: 2}
+  fadeMaterial: {fileID: 2100000, guid: f95df5d90dd28044aa28161db609a015, type: 2}
+  portalMaterial: {fileID: 2100000, guid: 8c9b89377e67d0744b14f73a696c367c, type: 2}
+  goldMaterial: {fileID: 2100000, guid: a6f3508571eb9a94992f3c5d3b111c4e, type: 2}
+  roadPreviews:
+  - {fileID: 2800000, guid: 3cafc10238273ea4c84a1ddb0dc985ff, type: 3}
+  - {fileID: 2800000, guid: 7a89f072e24d95a4f9959b3ccf3f6d75, type: 3}
+  - {fileID: 2800000, guid: 5e849323a0f7a3842bfc4660e251ca6c, type: 3}
+  - {fileID: 2800000, guid: 5c91eeae709de67489965b40631da3d8, type: 3}
+  - {fileID: 2800000, guid: 8ccf6d517384a9540b1605d66ff7579a, type: 3}
+  driverModel: {fileID: 919132149155446097, guid: 229db5772f18e0f46982bf4d94713586,
+    type: 3}
+  driverController: {fileID: 0}

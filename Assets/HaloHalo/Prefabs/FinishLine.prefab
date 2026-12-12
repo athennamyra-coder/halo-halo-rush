@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1787904087431731036
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3800942079573459260}
+  - component: {fileID: 553285107734311617}
+  - component: {fileID: 844223681250852572}
+  - component: {fileID: 9035433268557097400}
+  m_Layer: 0
+  m_Name: FinishLine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3800942079573459260
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787904087431731036}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &553285107734311617
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787904087431731036}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10, y: 7.2, z: 1.7}
+  m_Center: {x: 0, y: 2.95, z: 0}
+--- !u!114 &844223681250852572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787904087431731036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28ae2466cf4a6254ab4b49826b0ec13f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.FinishLine
+--- !u!114 &9035433268557097400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787904087431731036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb5e80f5e70bbee4d9181ce0284c2945, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.FinishGate
+  style: 0
+  width: 10
+  approachTitle: FIESTA FINISH!
+  approachSubtitle: 
+  farTitle: HALO-HALO RUSH
+  farSubtitle: 
+  checkeredStrip: 0
+  solidPoles: 0
+  archPrefab: {fileID: 6810259069447468715, guid: 5cdf1b2b8a98d6e40a85d1cde3907099,
+    type: 3}
+  bannerMaterial: {fileID: 2100000, guid: bbfa65ffdd94c9c4b8aea375c6d68de2, type: 2}
+  bambooMaterial: {fileID: 2100000, guid: 90a676dd6b473f54d8864e563bda555b, type: 2}
+  checkerMaterial: {fileID: 2100000, guid: 52b6dd3a47a210241a49e005af43d899, type: 2}

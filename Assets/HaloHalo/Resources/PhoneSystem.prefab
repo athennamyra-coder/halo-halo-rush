@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6055176011444493394
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1630087954544505689}
+  - component: {fileID: 4444653709478322196}
+  - component: {fileID: 1189344242985714043}
+  - component: {fileID: 6310025981384130196}
+  m_Layer: 0
+  m_Name: PhoneSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1630087954544505689
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6055176011444493394}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4444653709478322196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6055176011444493394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad90d8caf09323a43baf0664bc2f9052, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.MessageService
+--- !u!114 &1189344242985714043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6055176011444493394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44d09cfe5e0b58642b236b8969c76865, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.MusicPlayer
+  playlist: {fileID: 11400000, guid: 67be18a87ff29e342b458197f55655eb, type: 2}
+  autoPlayInLevels: 0
+  defaultVolume: 0.8
+--- !u!114 &6310025981384130196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6055176011444493394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c90f45f2e57e5f4391e57a59de7a468, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.PhoneSystem
+  levelMessages:
+  - {fileID: 11400000, guid: 23044e17974541c4abe7b716c8be6015, type: 2}
+  - {fileID: 11400000, guid: 6bbb406a7113046469be6f34c1114925, type: 2}
+  - {fileID: 11400000, guid: 4640adb17ff26b444be3027b55db56ac, type: 2}
+  - {fileID: 11400000, guid: 62619321f57747c41957a00c798a0c94, type: 2}
+  - {fileID: 11400000, guid: a3fd17d760439ab498ca489702b90031, type: 2}
+  useLegacyPopups: 0
+  pauseWhilePhoneOpen: 0
+  phoneKey: 112
+  playPauseKey: 107
+  nextKey: 110
+  previousKey: 98
+  phoneHeight: 0.7
+  dingClip: {fileID: 8300000, guid: 179db782f1044bc48b9dff5d487c4bef, type: 3}
+  dingVolume: 0.8
+  mixer: {fileID: 24100000, guid: dafcfa4acd38add4dbfa5e324e9ee606, type: 2}
+  musicGroup: {fileID: 24300010, guid: dafcfa4acd38add4dbfa5e324e9ee606, type: 2}
+  sfxGroup: {fileID: 24300012, guid: dafcfa4acd38add4dbfa5e324e9ee606, type: 2}
+  uiGroup: {fileID: 24300014, guid: dafcfa4acd38add4dbfa5e324e9ee606, type: 2}
+  musicVolumeParameter: MusicVolume
+  messagesAppIcon: {fileID: 0}
+  musicAppIcon: {fileID: 0}
+  mapAppIcon: {fileID: 0}
+  listAppIcon: {fileID: 0}

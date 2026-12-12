@@ -1,0 +1,311 @@
+fileFormatVersion: 2
+guid: b9f6aff22b34b4d4fa0b039aef7e45a7
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Campfire
+    second: {fileID: 2100000, guid: 0216c027cb15f124da73d434f267ea39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DamageZone
+    second: {fileID: 2100000, guid: 5aab1f4ab913bc04c8f9fc9bce722781, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Grass
+    second: {fileID: 2100000, guid: 4ce7e983f8d17f84b9daa8cd07cef2f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_Campfire
+    second: {fileID: 2100000, guid: a85e5a9186b22194482e87f04b2fdd95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_DamageZone
+    second: {fileID: 2100000, guid: f8f5710b0ccae524bb2dc545d512c09b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_Grass
+    second: {fileID: 2100000, guid: dc84a7c24c4562a4a9a25b9c8637a0bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_M_SimpligonUniverse_02_A_01
+    second: {fileID: 2100000, guid: c9650bcf8d5d5ca489f1be0bd152e7ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_Medieval_Material
+    second: {fileID: 2100000, guid: bb8ff6ad032af094784eb2470678d90b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_Misc_Material
+    second: {fileID: 2100000, guid: e3b02062a9c16294f9c1296040c88fe2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_Nature
+    second: {fileID: 2100000, guid: 7c1f534ca2c915f4bbc7967227b31c02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonApocalypse_Material_01_A
+    second: {fileID: 2100000, guid: cc8be0fa09ce92746a8da1e02e008a0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_01_A
+    second: {fileID: 2100000, guid: a56b3a4b0c2b4334197f45e7d5a17518, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_02_A
+    second: {fileID: 2100000, guid: 7decf2c0523753440b3f4798180dcc9a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_03_A
+    second: {fileID: 2100000, guid: 62bc4aa380053e14088d887173b5825d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_04_A
+    second: {fileID: 2100000, guid: 9df86e6b779683b4eac61324fc2b73d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_Clouds
+    second: {fileID: 2100000, guid: 0b3a73bfa42c04c4c9d47154bcc11558, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_Glass
+    second: {fileID: 2100000, guid: 5e453926cf3bfad458ae85a290f18042, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_Plastic
+    second: {fileID: 2100000, guid: 29cc9f7656bfce34886d176f7503737e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonFarm_Water
+    second: {fileID: 2100000, guid: c30d314adae6b454183460eebe2a854c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_PolygonScifi_01_A
+    second: {fileID: 2100000, guid: 9efe4461a44d97c4a96bde905d3b5498, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_SimpleApocalypse
+    second: {fileID: 2100000, guid: 4f230781514230e4082dd7c7daa5dc78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_SimpleFarm
+    second: {fileID: 2100000, guid: 5fd311ec7e1ce5a4b8039bf74551b90c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hub_scp_we2_material_02
+    second: {fileID: 2100000, guid: 8198890969848e54fa929e5a31d9875b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_SimpligonUniverse_02_A_01
+    second: {fileID: 2100000, guid: ec149ece9f3c727478b1c358b3875afb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Medieval_Material
+    second: {fileID: 2100000, guid: 92af72d65b3c1b640bc06b410c27dd0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Misc_Material
+    second: {fileID: 2100000, guid: e981a606ba4afaa49a9c4581b2f95e44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Nature
+    second: {fileID: 2100000, guid: 3a6c5afbfe8f2244e81f83cd72fbf93d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonApocalypse_Material_01_A
+    second: {fileID: 2100000, guid: 5559f4bd61919794699dc333ba96fbf4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_01_A
+    second: {fileID: 2100000, guid: a2d466f4d0fff3441b1cbc9689e00217, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_02_A
+    second: {fileID: 2100000, guid: f211f06b9940f3041bd9458bd559cd34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_03_A
+    second: {fileID: 2100000, guid: 5c66db74bbdc219488752861271f7934, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_04_A
+    second: {fileID: 2100000, guid: 9d71cef238da386468406e5b8c1432e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_Clouds
+    second: {fileID: 2100000, guid: 03a9dd19221b18b4785f4e6f77342de9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_Glass
+    second: {fileID: 2100000, guid: b019f5fdb99c140439db45e2fa835114, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_Plastic
+    second: {fileID: 2100000, guid: 510db4bf3508a6d4592a7a3a088dfdf3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonFarm_Water
+    second: {fileID: 2100000, guid: f8f8f072f68cc654a88c41785954f7bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PolygonScifi_01_A
+    second: {fileID: 2100000, guid: e7de1c9971443064e925e16ed06cafe8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SimpleApocalypse
+    second: {fileID: 2100000, guid: abc5ae4c9ddc9fb47acd4be7c04f11a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SimpleFarm
+    second: {fileID: 2100000, guid: e76afa006b2892e40861027edad7ce40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: scp_we2_material_02
+    second: {fileID: 2100000, guid: 5017162baf25df34d920e13e8fab0c4b, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

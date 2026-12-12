@@ -1,0 +1,45 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds (the playable game is published as a GitHub Release instead)
+/[Bb]uild/
+/[Bb]uilds/
+
+# Unity ignores folders ending in "~" (backups, raw archives)
+*~/
+
+# Local backups made while developing
+/Backups/
+
+# Raw downloaded model sources (already imported into Assets/)
+/Level 1 Baryo sa Umaga/
+/bbr2-sun-city-strip/
+/chicken-gun-bigfarm-full-map/
+/race-track-mushroom-city/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.tmp
+*.pdb
+*.mdb
+*.apk
+*.aab
+*.unitypackage
+Thumbs.db
+Desktop.ini
+.DS_Store

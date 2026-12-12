@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0782f653c3466524e9edcbc4ce1f0e74, type: 3}
+  m_Name: DialogueData
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.DialogueData
+  speakers:
+  - name: Tita Nena
+    portrait: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+  - name: Tito Berto
+    portrait: {fileID: 21300000, guid: b45bb04d6a3258947ae36483a93853ad, type: 3}
+  - name: Aling Nena
+    portrait: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+  villagerPortrait: {fileID: 21300000, guid: bb09889ac4bf5784bb124f66f94c8b8e, type: 3}
+  conversations:
+  - id: Msg_L1_Start
+    entries:
+    - speaker: Aling Nena
+      filipino: '{player}! Hinihintay ka namin dito sa barangay. Kailangan natin
+        ng pinipig para sa Halo-Halo. Kolektahin mo ang 6!'
+      english: '{player}! We''re waiting for you here at the barangay. We need pinipig
+        for the Halo-Halo. Collect 6!'
+    - speaker: Aling Nena
+      filipino: Dumaan ka sa lahat ng checkpoint at tumawid sa finish bago maubos
+        ang oras.
+      english: Pass every checkpoint and cross the finish before time runs out.
+  - id: Msg_L1_Coins
+    entries:
+    - speaker: Aling Nena
+      filipino: Kailangan din natin ng yelo at gatas, at hindi 'yan libre! Kunin
+        mo ang mga piso sa daan. 60 piso ang kailangan natin.
+      english: We also need shaved ice and milk, and they aren't free! Grab the piso
+        coins on the road. We need 60 pesos.
+  - id: Msg_L1_Hint
+    entries:
+    - speaker: Tito Berto
+      filipino: Ingat sa mga kalabaw at manok sa daan!
+      english: Watch out for the carabaos and chickens on the road!
+  - id: Msg_L2_Start
+    entries:
+    - speaker: Aling Nena
+      filipino: "Ngayon, nata de coco sa baybayin! Huwag kalimutan ang mga piso,
+        may \u20B1{coins} ka na."
+      english: "Now, nata de coco at the beach! Don't forget the coins, you already
+        have \u20B1{coins}."
+    - speaker: Aling Nena
+      filipino: Kolektahin mo ang 10 nata de coco. Ingat sa nahuhulog na niyog at
+        sa mga lambat. Pumunta ka sa lagusan, tapos bumalik ka.
+      english: Collect 10 nata de coco. Watch out for falling coconuts and nets.
+        Drive to the tunnel, then come back.
+  - id: Msg_L2_Hint
+    entries:
+    - speaker: Tito Berto
+      filipino: May shortcut sa tabing-dagat, pero mag-ingat sa mga bangka at lambat!
+      english: There's a shortcut along the shore, but watch out for the boats and
+        nets!
+  - id: Msg_L3_Start
+    entries:
+    - speaker: Aling Nena
+      filipino: Mangga naman sa palengke! Ingat sa mga traysikel at kariton.
+      english: Next, mangoes at the market! Watch out for the tricycles and pushcarts.
+    - speaker: Aling Nena
+      filipino: Kolektahin mo ang 12 mangga bago maubos ang oras. Madulas ang basang
+        daan sa palengke ng isda!
+      english: Collect 12 mangoes before time runs out. The wet road by the fish
+        market is slippery!
+  - id: Msg_L3_Hint
+    entries:
+    - speaker: Tito Berto
+      filipino: May eskinita sa pagitan ng mga puwesto, mas mabilis doon!
+      english: There's an alley between the stalls, it's faster that way!
+  - id: Msg_L3_Coins
+    entries:
+    - speaker: Aling Nena
+      filipino: Maraming piso sa palengke, nakakalat sa tabi ng mga puwesto. Ingat
+        sa mga traysikel!
+      english: There are lots of coins in the market, scattered beside the stalls.
+        Watch out for tricycles!
+  - id: Msg_L4_Start
+    entries:
+    - speaker: Aling Nena
+      filipino: Ube at saging sa fiesta! Ilang piso na lang para sa yelo at gatas?
+      english: Ube and bananas at the fiesta! How many more coins for the ice and
+        milk?
+    - speaker: Aling Nena
+      filipino: "May \u20B1{coins} ka na. \u20B160 ang kailangan natin. Kolektahin
+        mo ang 9 ube!"
+      english: "You have \u20B1{coins}. We need \u20B160. Collect 9 ube!"
+  - id: Msg_L4_Hint
+    entries:
+    - speaker: Tito Berto
+      filipino: Maraming tao sa shortcut, dahan-dahan!
+      english: Lots of people on the shortcut, go slowly!
+  - id: Msg_L5_Start
+    entries:
+    - speaker: Aling Nena
+      filipino: Kumpleto na ang sangkap! Dumaan ka sa Halo-Halo shop para bumili
+        ng yelo at gatas, tapos umuwi ka na sa barangay!
+      english: All the ingredients are ready! Stop at the Halo-Halo shop to buy ice
+        and milk, then come home to the barangay!
+    - speaker: Aling Nena
+      filipino: "Kolektahin mo rin ang 10 saging. May \u20B1{coins} ka ngayon."
+      english: "Also collect 10 bananas. You have \u20B1{coins} right now."
+  - id: Msg_L5_Hint
+    entries:
+    - speaker: Tito Berto
+      filipino: Nasa tabi ng daan ang Halo-Halo shop. Magmaneho ka papasok o i-click
+        mo ito!
+      english: The Halo-Halo shop is by the road. Drive in or click it!
+  - id: Msg_L5_ShopDone
+    entries:
+    - speaker: Aling Nena
+      filipino: Ayan na! Umuwi ka na, hinihintay ka namin!
+      english: There it is! Come home, we're waiting for you!
+  - id: Msg_L5_ShopShort
+    entries:
+    - speaker: Aling Nena
+      filipino: "Kulang pa tayo ng \u20B1{missing}! May mga piso pa sa paligid ng
+        plaza."
+      english: "We're still short \u20B1{missing}! There are more coins around the
+        plaza."
+  - id: Msg_L1_Complete
+    entries:
+    - speaker: Aling Nena
+      filipino: Galing mo, {player}! Apat na lang!
+      english: Great job, {player}! Four more to go!
+  - id: Msg_L2_Complete
+    entries:
+    - speaker: Aling Nena
+      filipino: Galing mo, {player}! Tatlo na lang!
+      english: Great job, {player}! Three more to go!
+  - id: Msg_L3_Complete
+    entries:
+    - speaker: Aling Nena
+      filipino: Galing mo, {player}! Dalawa na lang!
+      english: Great job, {player}! Two more to go!
+  - id: Msg_L4_Complete
+    entries:
+    - speaker: Aling Nena
+      filipino: Galing mo, {player}! Isa na lang!
+      english: Great job, {player}! One more to go!
+  - id: Msg_L5_Complete
+    entries:
+    - speaker: Aling Nena
+      filipino: Ang galing mo, {player}! Umuwi ka na, gagawa na tayo ng Halo-Halo!
+      english: Amazing, {player}! Come home, let's make the Halo-Halo!

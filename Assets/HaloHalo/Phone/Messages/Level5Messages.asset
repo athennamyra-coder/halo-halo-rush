@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc29731305d86964f83ec198cacddcdb, type: 3}
+  m_Name: Level5Messages
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.LevelMessages
+  levelNumber: 5
+  clockStartMinutes: 1125
+  messages:
+  - key: Msg_L5_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Kumpleto na ang sangkap! Dumaan ka sa Halo-Halo shop para bumili ng
+      yelo at gatas, tapos umuwi ka na sa barangay!
+    english: All the ingredients are ready! Stop at the Halo-Halo shop to buy ice
+      and milk, then come home to the barangay!
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L5_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: "Kolektahin mo rin ang 10 saging. May \u20B1{coins} ka ngayon."
+    english: "Also collect 10 bananas. You have \u20B1{coins} right now."
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L5_Hint
+    speaker: Tito Berto
+    avatar: {fileID: 21300000, guid: b45bb04d6a3258947ae36483a93853ad, type: 3}
+    tagalog: Nasa tabi ng daan ang Halo-Halo shop. Magmaneho ka papasok o i-click
+      mo ito!
+    english: The Halo-Halo shop is by the road. Drive in or click it!
+    trigger: 4
+    triggerValue: 0
+  - key: Msg_L5_ShopDone
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Ayan na! Umuwi ka na, hinihintay ka namin!
+    english: There it is! Come home, we're waiting for you!
+    trigger: 6
+    triggerValue: 0
+  - key: Msg_L5_ShopShort
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: "Kulang pa tayo ng \u20B1{missing}! May mga piso pa sa paligid ng plaza."
+    english: "We're still short \u20B1{missing}! There are more coins around the
+      plaza."
+    trigger: 6
+    triggerValue: 0
+  - key: Msg_L5_Complete
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Ang galing mo, {player}! Umuwi ka na, gagawa na tayo ng Halo-Halo!
+    english: Amazing, {player}! Come home, let's make the Halo-Halo!
+    trigger: 5
+    triggerValue: 0

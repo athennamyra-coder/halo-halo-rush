@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc29731305d86964f83ec198cacddcdb, type: 3}
+  m_Name: Level4Messages
+  m_EditorClassIdentifier: Assembly-CSharp::HaloHaloRush.LevelMessages
+  levelNumber: 4
+  clockStartMinutes: 920
+  messages:
+  - key: Msg_L4_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Ube at saging sa fiesta! Ilang piso na lang para sa yelo at gatas?
+    english: Ube and bananas at the fiesta! How many more coins for the ice and milk?
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L4_Start
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: "May \u20B1{coins} ka na. \u20B160 ang kailangan natin. Kolektahin mo
+      ang 9 ube!"
+    english: "You have \u20B1{coins}. We need \u20B160. Collect 9 ube!"
+    trigger: 0
+    triggerValue: 0
+  - key: Msg_L4_Hint
+    speaker: Tito Berto
+    avatar: {fileID: 21300000, guid: b45bb04d6a3258947ae36483a93853ad, type: 3}
+    tagalog: Maraming tao sa shortcut, dahan-dahan!
+    english: Lots of people on the shortcut, go slowly!
+    trigger: 4
+    triggerValue: 0
+  - key: Msg_L4_Complete
+    speaker: Aling Nena
+    avatar: {fileID: 21300000, guid: adb8ae0c149305c4d860f2558c1e885b, type: 3}
+    tagalog: Galing mo, {player}! Isa na lang!
+    english: Great job, {player}! One more to go!
+    trigger: 5
+    triggerValue: 0

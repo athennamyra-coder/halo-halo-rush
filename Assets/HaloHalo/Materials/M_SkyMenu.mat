@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_SkyMenu
+  m_Shader: {fileID: 4800000, guid: 004ece24572a5ac45befc2558d62ca13, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 1000
+  stringTagMap:
+    RenderType: Background
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CloudCover: 0.42
+    - _CloudScale: 1.6
+    - _CloudSpeed: 0.006
+    - _HorizonSharpness: 2.4
+    - _SunSize: 0.04
+    m_Colors:
+    - _BottomColor: {r: 0.66999996, g: 0.666, b: 0.528, a: 1}
+    - _CloudColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CloudShade: {r: 0.769, g: 0.74899995, b: 0.804, a: 1}
+    - _HorizonColor: {r: 1, g: 0.84, b: 0.72, a: 1}
+    - _SunColor: {r: 1, g: 0.9, b: 0.75, a: 1}
+    - _SunDirection: {r: 0.409576, g: 0.5735764, b: -0.7094065, a: 0}
+    - _TopColor: {r: 0.34, g: 0.58, b: 0.96, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
